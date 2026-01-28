@@ -1,0 +1,38 @@
+[
+  {
+    "produceName": "maize",
+    "produceType": "cereal",
+    "date": "new Date()",
+    "produceTime": "new Date()",
+    "tonnage": "4000",
+    "cost": "1300000",
+    "DealerName": "Kitsa",
+    "branch": "Kampala",
+    "contact": "0781132565",
+    "soldPrice": "4000"
+  },
+  {
+    "produceName": "Beans",
+    "produceType": "cereal",
+    "date": "new Date()",
+    "produceTime": "new Date()",
+    "tonnage": "2000",
+    "cost": "1200000",
+    "DealerName": "Peter",
+    "branch": "Wakiso",
+    "contact": "0781332500",
+    "soldPrice": "5000"
+  },
+  {
+    "produceName": "Tomato",
+    "produceType": "fruit",
+    "date": "new Date()",
+    "produceTime": "new Date()",
+    "tonnage": "4000",
+    "cost": "1300000",
+    "DealerName": "Micheal",
+    "branch": "Kampala",
+    "contact": "0781132565",
+    "soldPrice": "4000"
+  }
+]
